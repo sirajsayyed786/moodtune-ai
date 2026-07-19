@@ -1,0 +1,6 @@
+{
+  "name": "MoodTune AI",
+  "description": "Dynamic emotion-reactive soundscapes and music customizer powered by camera facial analysis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
